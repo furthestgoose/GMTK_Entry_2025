@@ -2,6 +2,8 @@
 
 A short narrative-driven game about science, strategy, and survival. Manage sedation levels, operate lab machinery, and navigate high-stakes tasks as you progress through each day.
 
+This game was created in under 48 hours for the [Game Makers Toolkit Game Jam 2025](https://itch.io/jam/gmtk-2025).
+
 ---
 
 ## 🎮 Play the Game  
